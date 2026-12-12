@@ -100,7 +100,3 @@ A lift above 1 means the items are bought together more often than chance would 
 ```r
 install.packages(c("readr", "dplyr", "arules"))
 ```
-
-## Note
-
-The dataset is dummy data made for learning purposes, so the results show the method and are not real business findings.
