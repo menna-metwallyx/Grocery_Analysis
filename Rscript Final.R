@@ -107,7 +107,7 @@ if (nclusters>=2 & nclusters<=4){
 }else {print("Wrong input")}
 
 #Apriori Algorithm
-grc_1 <- read.transactions("C:\\Users\\muazs\\Documents\\grc_1.txt", sep=",")
+grc_1 <- read.transactions("C:\\Users\\mmetwally\\Documents\\grc_1.txt", sep=",")
 
 min_support<-as.numeric(readline("Enter minimum suport: "))
 min_confidence<-as.numeric(readline("Enter minimum confidence: "))
