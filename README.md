@@ -36,7 +36,7 @@ All user inputs are validated before running.
 ## Visualizations
 
 ### Dashboard: payment methods, spending by age, spending by city, spending distribution
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 - Cash spending is slightly higher than credit spending.
 - Ages **22, 37 and 55** spend the most.
@@ -44,25 +44,25 @@ All user inputs are validated before running.
 - Total spending ranges from **100 to 2,500**, with a median of about **1,250**.
 
 ### Total spending by customer and customer count by gender
-![Spending by customer and count by gender](images/spending_by_customer_and_gender_count.png)
+![Spending by customer and count by gender](spending_by_customer_and_gender_count.png)
 
 - The top 3 customers by spending are **Mohamed, Magdy and Walaa**.
 - There are slightly more male customers than female customers.
 
 ### Total spending by gender
-![Spending by gender](images/spending_by_gender.png)
+![Spending by gender](spending_by_gender.png)
 
 - Male customers spend more in total than female customers.
 
 ### Most selling items
-![Most selling items](images/most_selling_items.png)
+![Most selling items](most_selling_items.png)
 
 - Top 3 items: **whole milk, other vegetables, rolls/buns**
 - Bottom 3 items: **baby food, sound storage medium, preservation products**
 
 ## K-Means clustering (customers by age and total spending)
 
-![K-Means output](images/kmeans_output.png)
+![K-Means output](kmeans_output.png)
 
 With 3 clusters (sizes 3, 5, 4):
 
@@ -80,7 +80,7 @@ Cluster 1 (ages 22, 37, 55) is the high-spending segment.
 
 ## Apriori association rules
 
-![Apriori rules](images/apriori_rules.png)
+![Apriori rules](apriori_rules.png)
 
 First 10 rules with minimum support = 0.01 and minimum confidence = 0.01. For example:
 
